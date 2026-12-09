@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SHADOW</string>
+    <string name="accessibility_description">Lets SHADOW read the screen, tap and type for you when you ask. Nothing is sent anywhere except the text of your own chat messages to the AI provider you choose.</string>
+</resources>
